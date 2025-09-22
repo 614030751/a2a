@@ -1,0 +1,390 @@
+INFO:     Started server process [3434700]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10807 (Press CTRL+C to quit)
+INFO:     Started server process [58486]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8025 (Press CTRL+C to quit)
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:41674 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:48506 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:50796 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:50808 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     124.156.181.138:45581 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:     124.156.181.138:38419 - "POST /AgentApi/getmessages/ HTTP/1.1" 400 Bad Request
+INFO:     54.221.146.102:47628 - "GET /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:     54.221.146.102:47640 - "GET /AgentApi/getmessages/ HTTP/1.1" 405 Method Not Allowed
+INFO:     121.228.147.3:51628 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:     121.228.147.3:51200 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:     54.91.104.143:32906 - "GET /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:     54.91.104.143:32920 - "GET /AgentApi/getmessages/ HTTP/1.1" 405 Method Not Allowed
+INFO:     Started server process [356638]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8025 (Press CTRL+C to quit)
+INFO:     121.237.36.29:20860 - "GET / HTTP/1.1" 404 Not Found
+INFO:     121.237.36.28:21710 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     121.237.36.30:62872 - "GET / HTTP/1.1" 404 Not Found
+INFO:     183.134.59.131:21134 - "GET / HTTP/1.1" 404 Not Found
+INFO:     121.237.36.27:23080 - "GET / HTTP/1.1" 404 Not Found
+INFO:     183.134.59.131:21135 - "GET / HTTP/1.1" 404 Not Found
+/home/ubuntu/a2a/frame_supply_agent/.venv/lib/python3.12/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [494301]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8025 (Press CTRL+C to quit)
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     124.156.181.138:38567 - "POST / HTTP/1.1" 200 OK
+INFO:     124.156.181.138:36521 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     45.33.109.8:39468 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.218:42482 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.234.217.192:52538 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.133.253:51485 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.133.253:58288 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.102:52567 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.102:59202 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.107:50374 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.107:62124 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.53:52118 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.211.53:65406 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.133.165:55116 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.133.165:60330 - "GET / HTTP/1.1" 405 Method Not Allowed
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/frame_supply_agent/.venv/lib/python3.12/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/frame_supply_agent/.venv/lib/python3.12/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 23 validation errors for A2ARequest
+SendMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'parts': [{'text': '我...4422-afbf-4bd19b5645d5'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.role
+  Field required [type=missing, input_value={'parts': [{'text': '我...4422-afbf-4bd19b5645d5'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'parts': [{'text': '我...4422-afbf-4bd19b5645d5'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.role
+  Field required [type=missing, input_value={'parts': [{'text': '我...4422-afbf-4bd19b5645d5'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'missing', 'loc': ['SendMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     43.162.109.76:34814 - "POST / HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/frame_supply_agent/.venv/lib/python3.12/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/frame_supply_agent/.venv/lib/python3.12/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 23 validation errors for A2ARequest
+SendMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'parts': [{'text': '我...4422-afbf-4bd19b5645d5'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.role
+  Field required [type=missing, input_value={'parts': [{'text': '我...4422-afbf-4bd19b5645d5'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'parts': [{'text': '我...4422-afbf-4bd19b5645d5'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.role
+  Field required [type=missing, input_value={'parts': [{'text': '我...4422-afbf-4bd19b5645d5'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...22-afbf-4bd19b5645d5'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'parts': [{'...422-afbf-4bd19b5645d5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'missing', 'loc': ['SendMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'parts': [{'text': '我要查找车架供应商'}], 'contextId': '064cfb27-df75-4422-afbf-4bd19b5645d5'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     43.162.109.76:47936 - "POST / HTTP/1.1" 200 OK
+INFO:     162.216.150.253:50366 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.253:63934 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.104.11.51:26368 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.15:51218 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.211.15:61280 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.132.247:51578 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.132.247:64300 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.113:56354 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.113:57556 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.90.244.6:57910 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.90.244.6:57914 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     35.203.211.219:54057 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.211.219:58980 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.135:55142 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.135:63426 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.76.34.183:47718 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.169:55358 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.169:62246 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.170:51910 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.170:62574 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.132.101:56590 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.132.101:64002 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     222.186.13.130:51178 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     222.186.13.130:50460 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     222.186.13.130:50474 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     222.186.13.130:50480 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     69.164.217.74:49188 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.234.217.192:25074 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.198:51532 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.90.244.17:37714 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.90.244.17:37730 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     35.203.210.213:56719 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.213:60238 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.133.48:56976 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.133.48:62348 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.38.154.242:57498 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.109:50076 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.109:58586 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.78:56150 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.78:61230 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     162.216.150.83:55376 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.83:60752 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.217:52830 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.217:58662 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.9:52964 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.9:63888 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.90.244.19:42354 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.90.244.19:42362 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     35.203.210.26:51615 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.26:57888 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.234.217.192:60114 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.238:55419 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.238:64258 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.52.204.70:57944 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.132.113:50921 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.132.113:65028 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.164:56032 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.211.164:65290 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.133.15:49787 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.133.15:62888 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.33.12.122:50526 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     66.228.53.204:50078 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.133.104:54990 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.133.104:62806 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.207:53789 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.211.207:64766 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     123.160.223.75:47271 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     111.7.106.105:44276 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.160.223.72:15854 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.234:52053 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.211.234:62708 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.246:53891 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.246:63544 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.110:50366 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.110:61688 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.67:57136 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.67:61774 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.240:51102 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.240:57530 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.132.154:49961 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.132.154:62668 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.105.128.11:15078 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.76:54178 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.76:58058 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.152:55513 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.211.152:63222 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     87.236.176.168:55013 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.44:52807 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.44:57734 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.8:51833 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.210.8:61758 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.35:52793 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.35:59144 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.33.109.18:56855 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.181.179:37436 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.133.101:55645 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.133.101:62788 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.48:51950 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.211.48:60622 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.220:52488 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.220:59694 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     87.236.176.145:56277 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.190:49991 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.190:65268 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.45:49281 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.45:58038 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.210.65:57024 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.65:64558 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.34:35533 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.26:55597 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.26:58508 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.180:56103 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.211.180:57424 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.41:46919 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.234.217.192:37352 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.27:59371 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.187:51317 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.187:62002 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.132.194:50179 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.132.194:60928 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.37:53255 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.37:63090 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.177:51858 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.177:60094 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.115.134:35626 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.115:22780 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.167:53324 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     162.216.150.167:63560 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     123.160.223.73:42730 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.160.223.74:8258 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     106.75.47.235:40282 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.132.206:53024 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.132.206:57474 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.200:51347 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.200:61440 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     87.236.176.94:37209 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.254:55144 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.254:62538 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.167:50187 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.210.167:58138 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.163:53396 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.163:63828 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     139.144.52.241:52232 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     139.144.52.241:52240 - "OPTIONS / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     139.144.52.241:60054 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.174:52081 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.174:63028 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.224:57193 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.224:62376 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.119.165:29232 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.168:56773 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.74:49322 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.211.74:59192 - "GET / HTTP/1.1" 405 Method Not Allowed

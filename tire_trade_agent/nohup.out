@@ -1,0 +1,220 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/a2a/tire_trade_agent/__main__.py", line 22, in <module>
+    raise ValueError("GOOGLE_API_KEY environment variable not set.")
+ValueError: GOOGLE_API_KEY environment variable not set.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/a2a/tire_trade_agent/__main__.py", line 12, in <module>
+    from agent import TireTradeAgent
+  File "/home/ubuntu/a2a/tire_trade_agent/agent.py", line 7, in <module>
+    from google.adk.agents.llm_agent import LlmAgent
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/__init__.py", line 16, in <module>
+    from .agents.llm_agent import Agent
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/agents/__init__.py", line 15, in <module>
+    from .base_agent import BaseAgent
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 44, in <module>
+    from ..events.event import Event
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/events/__init__.py", line 15, in <module>
+    from .event import Event
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/events/event.py", line 25, in <module>
+    from ..models.llm_response import LlmResponse
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/models/__init__.py", line 19, in <module>
+    from .llm_request import LlmRequest
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/models/llm_request.py", line 24, in <module>
+    from ..tools.base_tool import BaseTool
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/tools/__init__.py", line 17, in <module>
+    from .agent_tool import AgentTool
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/tools/agent_tool.py", line 25, in <module>
+    from ..memory.in_memory_memory_service import InMemoryMemoryService
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/memory/__init__.py", line 29, in <module>
+    from .vertex_ai_rag_memory_service import VertexAiRagMemoryService
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/adk/memory/vertex_ai_rag_memory_service.py", line 27, in <module>
+    from vertexai.preview import rag
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/vertexai/__init__.py", line 20, in <module>
+    from google.cloud.aiplatform import version as aiplatform_version
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform/__init__.py", line 24, in <module>
+    from google.cloud.aiplatform import initializer
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform/initializer.py", line 35, in <module>
+    from google.cloud.aiplatform import compat
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform/compat/__init__.py", line 18, in <module>
+    from google.cloud.aiplatform.compat import services
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform/compat/services/__init__.py", line 18, in <module>
+    from google.cloud.aiplatform_v1beta1.services.dataset_service import (
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform_v1beta1/__init__.py", line 21, in <module>
+    from .services.dataset_service import DatasetServiceClient
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform_v1beta1/services/dataset_service/__init__.py", line 16, in <module>
+    from .client import DatasetServiceClient
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform_v1beta1/services/dataset_service/client.py", line 66, in <module>
+    from google.cloud.aiplatform_v1beta1.services.dataset_service import pagers
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform_v1beta1/services/dataset_service/pagers.py", line 40, in <module>
+    from google.cloud.aiplatform_v1beta1.types import annotation
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform_v1beta1/types/__init__.py", line 213, in <module>
+    from .evaluation_service import (
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/cloud/aiplatform_v1beta1/types/evaluation_service.py", line 3567, in <module>
+    class PairwiseMetricInstance(proto.Message):
+  File "/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/proto/message.py", line 251, in __new__
+    file_info.descriptor.message_type.add().MergeFrom(desc)
+KeyboardInterrupt
+INFO:     Started server process [56333]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8023 (Press CTRL+C to quit)
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:56168 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     47.104.192.131:46714 - "GET / HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:46726 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:46732 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:46748 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:46754 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:46770 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:46786 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:34716 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:34730 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     114.26.133.251:9279 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:     114.26.133.251:15805 - "POST /AgentApi/getmessages/ HTTP/1.1" 400 Bad Request
+INFO:     Started server process [302471]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8023 (Press CTRL+C to quit)
+INFO:     Started server process [312802]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8023 (Press CTRL+C to quit)
+INFO:     38.181.81.167:30902 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '帮我生产200辆汽车？' for session: f98e7e01-7411-4611-b158-317e03811385
+INFO:     38.181.81.167:30910 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': 'bc61abe86dae5bf5de5b1144ba6a2a6e787973cf5df202a453e0b17f7e22eceb', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': 'dee028a2a82846cbb250ace1ab0dadf8'}
+INFO:     38.181.81.167:28472 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '帮我生产200辆汽车？' for session: e314896d-855d-4f38-be87-bd3ea5076ffa
+INFO:     38.181.81.167:28478 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': 'bc61abe86dae5bf5de5b1144ba6a2a6e787973cf5df202a453e0b17f7e22eceb', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': 'cadc7e59f4ab40c6af1ba8f237ff7081'}
+INFO:     212.107.29.198:20776 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '日本东京明天有公寓吗？推荐给我一个' for session: 2fb59607-f24f-41cb-af7b-93a1ffcc5745
+INFO:     212.107.29.198:20782 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '8e24e9e009ccde5b2b3fcbe9c9f3dae5ca712f9943922f369f29a1fc9b4f1203', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': 'b24fcc442ef04255b87936799506fd95'}
+INFO:     212.107.29.198:45202 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '日本东京明天有公寓吗？推荐给我一个' for session: 8fad4af0-c059-4d01-99ef-1cdeeb20a813
+INFO:     212.107.29.198:45208 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 500, 'message': '转账失败，错误码：1317，错误描述：Transaction operation too frequent', 'data': None, 'traceId': 'eb0ddb729cb4447f885ac7746c103bf0'}
+INFO:     212.107.29.198:8928 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '日本东京明天有公寓吗？推荐给我一个' for session: ab751ce4-eab5-46b3-8070-785b6b0585d4
+INFO:     212.107.29.198:8940 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '8e24e9e009ccde5b2b3fcbe9c9f3dae5ca712f9943922f369f29a1fc9b4f1203', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '1c87c83c765d4745812743083090ace0'}
+INFO:     212.107.29.198:42508 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '日本东京明天有公寓吗？推荐给我一个' for session: 4b13e21e-5704-4004-ac6a-81df68f3a655
+INFO:     212.107.29.198:42514 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 500, 'message': '转账失败，错误码：1315，错误描述：Transaction already exists.', 'data': None, 'traceId': '8dd44df8cfb04011be32156f8d86f05d'}
+INFO:     212.107.29.198:59308 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '日本东京明天有公寓吗？推荐给我一个' for session: 10565ac9-79f4-421e-ab33-ff4cf0114a55
+INFO:     212.107.29.198:59312 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 500, 'message': '转账失败，错误码：1317，错误描述：Transaction operation too frequent', 'data': None, 'traceId': '0e4de19db50d4b3390f9120cd6baebf4'}
+INFO:     212.107.29.198:59326 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '日本东京明天有公寓吗？推荐给我一个' for session: a56ec7a5-266a-4dfb-a096-c8001e1fa13e
+INFO:     212.107.29.198:59336 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 500, 'message': '转账失败，错误码：1317，错误描述：Transaction operation too frequent', 'data': None, 'traceId': 'd28e8d914eae4dcea5d23d21db3f29e4'}
+INFO:     212.107.29.198:23124 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '日本东京明天有公寓吗？推荐给我一个' for session: 9e5f912e-65a8-42a0-a4f3-68c60d7a4fbc
+INFO:     212.107.29.198:23132 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '8e24e9e009ccde5b2b3fcbe9c9f3dae5ca712f9943922f369f29a1fc9b4f1203', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '530cb0676f0c4eb48046d06cc499ab78'}
+INFO:     212.107.29.198:44608 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '日本东京明天有公寓吗？推荐给我一个' for session: a7fff37b-6d8d-4612-9047-320f3b6775a1
+INFO:     212.107.29.198:44612 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 500, 'message': '转账失败，错误码：1317，错误描述：Transaction operation too frequent', 'data': None, 'traceId': '045ebb64d6134f0789632f65540ce028'}
+INFO:     212.107.29.198:59994 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '日本东京明天有公寓吗？推荐给我一个' for session: 1199d8f4-037a-4108-bbfd-879f71b77440
+INFO:     212.107.29.198:59996 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '956958c94c1ff8a9138a13a79ff6b8e4f4b261000ac4b36dbc395cea12e8aa46', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '2e36a9ad274e46ac9d5161580972e59c'}
+INFO:     212.107.29.198:59998 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+/home/ubuntu/a2a/tire_trade_agent/.venv/lib/python3.12/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [481238]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8023 (Press CTRL+C to quit)
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '15ed7feb8e6a82001dbf7e75c4b118d0ec3be74c41e6feb4a0835e003fd835c2', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': 'cf940609cae94ca58072f5bbe8b692b4'}
+INFO:     124.156.181.138:45357 - "POST / HTTP/1.1" 200 OK
+INFO:     124.156.181.138:33791 - "POST / HTTP/1.1" 200 OK
+INFO:     124.156.181.138:39313 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:50556 - "POST /AgentApi/getmessages/ HTTP/1.1" 404 Not Found
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:56614 - "POST /AgentApi/getmessages/ HTTP/1.1" 404 Not Found
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '02b8e9be4850525abb71734f932a3802bde7744c8187bac78e615ca0ca9fd951', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '2907e48a351849a6a78cb2857c2c5238'}
+INFO:     212.107.29.198:57118 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '02b8e9be4850525abb71734f932a3802bde7744c8187bac78e615ca0ca9fd951', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': 'a774a91823d14bd583ae959f78bd7455'}
+INFO:     212.107.29.198:1594 - "POST / HTTP/1.1" 200 OK
+INFO:     45.33.109.18:45105 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.222:31588 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.181.251:28190 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     104.234.115.112:44952 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     104.234.115.112:34960 - "GET /manage/account/login HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:47124 - "GET /admin/index.html HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:46114 - "GET /index.html HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:44580 - "GET /%2BCSCOE%2B/logon.html HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:59064 - "GET /cgi-bin/login.cgi HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:49874 - "GET /login.htm HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:40332 - "GET /login.html HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:42698 - "GET /login.jsp HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:60744 - "GET /login HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:43606 - "GET /doc/index.html HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:36260 - "GET /remote/login HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:39780 - "GET //admin/login.asp HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:49504 - "GET /web/ HTTP/1.1" 404 Not Found
+INFO:     104.234.115.112:43412 - "GET //webpages/login.html HTTP/1.1" 404 Not Found
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': 'a36bbe488241d5e642cec18fa46bcefb04edebd2008cf4bd576f36462457bbae', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '90d2bce8c9df40ada319886993730fab'}
+INFO:     43.162.109.76:42470 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '72e3c032b4b20c677942e6df85346ce56371ad9ef856a2405815e1a877426f62', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '0267d146be794ec39388b93aef0616f3'}
+INFO:     43.162.109.76:56320 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': 'ac91e84641764747bc763503a3b525df096c8a4131a8901056d8ab8ed7fde049', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '2ac0b1b76ef1407887795754b312bd1b'}
+INFO:     43.162.109.76:36778 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': 'a1cd7ee7b691d10c6b41fb942dfb8a641c61b7b7f8a1c1c2c964b63a23f44ab7', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '59eadfba229946478d0b289a74f14bee'}
+INFO:     43.162.109.76:58846 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '7c0ee077b684bc3be1cbe7e4b20674f1a76ccd7debab000e53fa5786f818c8e1', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '20d8d658b0cc497cb5a68af241962653'}
+INFO:     43.162.109.76:49044 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '7a69a3648619194f13c0e7b3a5dd4f892964db3a3dcd374b759a4a0d4cd7e728', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': 'fe55cce978024771976e1875145ad3df'}
+INFO:     43.162.109.76:33070 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '6da30ee893287dff59e00c065a42e538f40c37cc7cbe54a0dad5107f9d674a44', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '5960736da2d34adaa591a1a692a742a7'}
+INFO:     43.162.109.76:37682 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '631c1afcc88a35a27519ab6f99c3b8bf01df11058c528d4a0397deb03adaaafe', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '5c50d7078ae64885af97cdd35c97da49'}
+INFO:     43.162.109.76:34132 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': 'bfe6db346b946a9b85b4867bac1a8a311db69a33ab8a0f94cd5c78f45394174f', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '67c1ccc0b3da443db18fa0ee552d0388'}
+INFO:     43.162.109.76:58810 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '696b99cfdee5934815f4c88c6a46f0b188a04ea57d0a3dba95cc5cd322817c92', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': 'be41bf855ba04b2cb62bad6db9d2ffa7'}
+INFO:     43.162.109.76:43456 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+API Response data: {'code': 0, 'message': '操作成功', 'data': {'hash': '9394be4ccc2af093ee6c1b07a62e288d3d2c62fa89242fe0f52c06ffb8e26e09', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:ef25XsX1QLoaTB459SpucsM8i4baHPnAE', 'amount': 0.06}, 'traceId': '6b295f89a4094b509d7aa1d0d52e7fc8'}
+INFO:     43.162.109.76:40394 - "POST / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.222:31192 - "GET / HTTP/1.1" 405 Method Not Allowed

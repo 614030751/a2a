@@ -1,0 +1,227 @@
+INFO:     Started server process [3480451]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10811 (Press CTRL+C to quit)
+INFO:     Started server process [65040]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8029 (Press CTRL+C to quit)
+WARNING:  Invalid HTTP request received.
+INFO:     47.253.54.248:43670 - "GET / HTTP/1.1" 404 Not Found
+INFO:     47.253.54.248:54136 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     47.253.54.248:54144 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     47.253.54.248:54156 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     47.253.54.248:54166 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     47.253.54.248:54182 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     47.253.54.248:54184 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:32892 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:45674 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     124.156.181.138:42391 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:     124.156.181.138:44449 - "POST /AgentApi/getmessages/ HTTP/1.1" 400 Bad Request
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/a2a/battery_supply_agent/__main__.py", line 12, in <module>
+    from agent import BatterySupplyAgent
+  File "/home/ubuntu/a2a/battery_supply_agent/agent.py", line 5, in <module>
+    from google.adk.agents.llm_agent import LlmAgent
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/google/adk/__init__.py", line 16, in <module>
+    from .agents.llm_agent import Agent
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/google/adk/agents/__init__.py", line 15, in <module>
+    from .base_agent import BaseAgent
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 33, in <module>
+    from google.genai import types
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/google/genai/__init__.py", line 19, in <module>
+    from .client import Client
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/google/genai/client.py", line 22, in <module>
+    from ._api_client import BaseApiClient
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 57, in <module>
+    from .types import HttpOptions
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/google/genai/types.py", line 70, in <module>
+    from mcp import types as mcp_types
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/mcp/__init__.py", line 1, in <module>
+    from .client.session import ClientSession
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/mcp/client/session.py", line 10, in <module>
+    import mcp.types as types
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/mcp/types.py", line 725, in <module>
+    class EmbeddedResource(BaseModel):
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_model_construction.py", line 237, in __new__
+    complete_model_class(
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_model_construction.py", line 597, in complete_model_class
+    schema = gen_schema.generate_schema(cls)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 711, in generate_schema
+    schema = self._generate_schema_inner(obj)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 1004, in _generate_schema_inner
+    return self._model_schema(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 837, in _model_schema
+    {k: self._generate_md_field_schema(k, v, decorators) for k, v in fields.items()},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 1206, in _generate_md_field_schema
+    common_field = self._common_field_schema(name, field_info, decorators)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 1372, in _common_field_schema
+    schema = self._apply_annotations(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 2297, in _apply_annotations
+    schema = get_inner_schema(source_type)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_schema_generation_shared.py", line 83, in __call__
+    schema = self._handler(source_type)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 2279, in inner_handler
+    schema = self._generate_schema_inner(obj)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 1009, in _generate_schema_inner
+    return self.match_type(obj)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 1123, in match_type
+    return self._match_generic_type(obj, origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 1146, in _match_generic_type
+    return self._union_schema(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 1434, in _union_schema
+    choices.append(self.generate_schema(arg))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 711, in generate_schema
+    schema = self._generate_schema_inner(obj)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 1004, in _generate_schema_inner
+    return self._model_schema(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 727, in _model_schema
+    with self.defs.get_schema_or_ref(cls) as (model_ref, maybe_schema):
+  File "/usr/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py", line 2762, in get_schema_or_ref
+    ref = get_type_ref(tp)
+          ^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_core_utils.py", line 75, in get_type_ref
+    args = get_args(type_) if is_generic_alias(type_) else (args_override or ())
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/pydantic/_internal/_typing_extra.py", line 191, in is_generic_alias
+    def is_generic_alias(tp: Any, /) -> bool:
+    
+KeyboardInterrupt
+INFO:     Started server process [415012]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8029 (Press CTRL+C to quit)
+INFO:     124.156.181.138:33527 - "POST / HTTP/1.1" 404 Not Found
+INFO:     124.156.181.138:41919 - "POST / HTTP/1.1" 404 Not Found
+INFO:     124.156.181.138:33583 - "POST / HTTP/1.1" 404 Not Found
+INFO:     124.156.181.138:40697 - "POST / HTTP/1.1" 404 Not Found
+/home/ubuntu/a2a/battery_supply_agent/.venv/lib/python3.12/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [522875]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8029 (Press CTRL+C to quit)
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:54854 - "POST / HTTP/1.1" 200 OK
+INFO:     45.33.109.17:50415 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.197:45188 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.198:41040 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:56516 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:51670 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:50062 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:54336 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:37038 - "POST / HTTP/1.1" 200 OK
+INFO:     172.236.228.198:17246 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:46186 - "POST / HTTP/1.1" 200 OK
+INFO:     223.113.128.225:58102 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     106.75.71.166:51864 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     106.75.71.166:51900 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     106.75.71.166:51922 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     106.75.71.166:51920 - "GET /robots.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.115.134:46590 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.127.133:38416 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.220:41830 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.90.244.16:32804 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.90.244.16:32808 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     34.38.19.235:32914 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.208:34484 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     210.16.164.66:33494 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     123.160.223.75:42602 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     111.7.96.180:41766 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     111.7.106.107:27311 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.115.134:41405 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.202:16108 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.235.40.131:50064 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.228.53.136:42936 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.207.129:39464 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.172.21:57050 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.104.11.46:30162 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     139.144.52.241:44404 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     139.144.52.241:44410 - "OPTIONS / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.228.53.78:54134 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.

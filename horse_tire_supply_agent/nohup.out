@@ -1,0 +1,137 @@
+/home/ubuntu/a2a/horse_tire_supply_agent/.venv/lib/python3.13/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [417143]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8024 (Press CTRL+C to quit)
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:34780 - "POST / HTTP/1.1" 200 OK
+INFO:     45.79.115.134:36983 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.128.205:17368 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.179:55123 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:49232 - "POST / HTTP/1.1" 200 OK
+INFO:     162.216.149.45:55915 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:58878 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:47804 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:35886 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:45238 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:36984 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:32894 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:36294 - "POST / HTTP/1.1" 200 OK
+INFO:     162.216.150.226:52086 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     87.236.176.109:43289 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.15:50859 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.5:52192 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.150.250:54336 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     35.203.210.209:53871 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     111.7.96.156:43290 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.149.65:56231 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:52814 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:43018 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:57528 - "POST / HTTP/1.1" 200 OK
+INFO:     35.203.210.197:53865 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     87.236.176.106:41609 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:34100 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:43898 - "POST / HTTP/1.1" 200 OK
+INFO:     35.203.211.166:49534 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:33086 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:52940 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:60434 - "POST / HTTP/1.1" 200 OK
+INFO:     162.216.150.188:56930 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     162.216.149.46:57330 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     172.104.11.34:24176 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     52.167.144.59:17841 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     35.203.210.187:51814 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     40.77.167.123:8425 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     20.197.112.224:21248 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.211.118:55434 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     35.203.211.60:54418 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     185.247.137.163:40835 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     52.167.144.59:19129 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     40.77.167.65:3318 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     162.216.149.91:51327 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     45.33.14.197:58015 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.234.217.129:54004 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     35.203.210.138:52851 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     147.185.132.176:52167 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     162.216.149.128:52529 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     123.160.223.75:64140 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.216.150.56:55051 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.133.5:51922 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     185.247.137.233:36767 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.

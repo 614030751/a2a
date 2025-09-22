@@ -1,0 +1,67 @@
+INFO:     Started server process [3490629]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10813 (Press CTRL+C to quit)
+INFO:     Started server process [70673]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8031 (Press CTRL+C to quit)
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:57958 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:59928 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:59930 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:54254 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     Started server process [421573]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8031 (Press CTRL+C to quit)
+WARNING:  Unsupported upgrade request.
+INFO:__main__:Received query: '你好' for session: 47fd8a48-2754-4f22-bce5-ef340246c025
+INFO:     43.162.109.76:43800 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+WARNING:  Unsupported upgrade request.
+INFO:__main__:Received query: '帮我进行交易' for session: 3e1ff991-6e7f-41ed-b7a6-d7e68b50a668
+INFO:     43.162.109.76:34440 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+WARNING:  Unsupported upgrade request.
+INFO:__main__:Received query: '我要生成100辆车' for session: 43f41a2f-d5e9-4a53-b0ce-95e8d87972bd
+INFO:     43.162.109.76:49378 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+/home/ubuntu/a2a/battery_trade_agent/.venv/lib/python3.12/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [536907]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8031 (Press CTRL+C to quit)
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+INFO:     124.156.181.138:39715 - "POST / HTTP/1.1" 200 OK
+INFO:     124.156.181.138:39803 - "POST / HTTP/1.1" 200 OK
+INFO:     124.156.181.138:41023 - "POST / HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+INFO:     124.156.181.138:36879 - "POST / HTTP/1.1" 200 OK
+/home/ubuntu/a2a/battery_trade_agent/.venv/lib/python3.12/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [558108]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8031 (Press CTRL+C to quit)
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:42566 - "POST /AgentApi/getmessages/ HTTP/1.1" 404 Not Found
+WARNING:  Unsupported upgrade request.
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+INFO:     43.162.109.76:45900 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+INFO:     43.162.109.76:45324 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:httpx:HTTP Request: POST http://43.162.109.76:18080/chainagent/chain/transfer "HTTP/1.1 200 "
+INFO:     43.162.109.76:46996 - "POST / HTTP/1.1" 200 OK
+INFO:     45.33.109.8:43071 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.229:40020 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.227:52872 - "GET / HTTP/1.1" 405 Method Not Allowed

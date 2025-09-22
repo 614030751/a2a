@@ -1,0 +1,894 @@
+/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [1494884]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8027 (Press CTRL+C to quit)
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:57796 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:37578 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:46706 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:48112 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:33150 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:37210 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:37222 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:37238 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:56642 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     127.0.0.1:34688 - "POST / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.115.59:50702 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.235.40.131:25058 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     192.155.90.220:57990 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.181.251:41046 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     210.16.164.66:43900 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.8.221:47970 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     66.228.53.157:46578 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     111.7.106.104:23807 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.160.223.72:64714 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.160.223.74:55316 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:60956 - "POST / HTTP/1.1" 200 OK
+INFO:     172.236.228.229:21740 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:54250 - "POST / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     87.236.176.184:59927 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.245:31046 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.206:52295 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     87.236.176.6:42275 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.247:41411 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.222:64376 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.105:54621 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     50.116.26.161:39605 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     66.228.53.46:3514 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     139.144.52.241:52248 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     139.144.52.241:52250 - "OPTIONS / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.235:55023 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     172.234.228.172:41542 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [3484761]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8027 (Press CTRL+C to quit)
+INFO:     43.162.109.76:47002 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+WARNING:  Invalid HTTP request received.
+INFO:     111.7.96.181:10282 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.160.223.73:62829 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.142.154.37:46172 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     152.32.192.241:2698 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     152.32.192.241:2716 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     54.170.99.117:65117 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.171:37043 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.207.252:33411 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.234.217.129:31332 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.224:45608 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     166.1.190.229:14077 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:35590 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:45896 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     166.1.190.229:24003 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     166.1.190.229:11915 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     166.1.190.229:13403 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     166.1.190.229:10453 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:56354 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:54942 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:52064 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:52068 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:48826 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:36346 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:33130 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obj, strict=strict, from_attributes=from_attributes, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 23 validation errors for A2ARequest
+SendMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'missing', 'loc': ['SendMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     43.162.109.76:44502 - "POST / HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obj, strict=strict, from_attributes=from_attributes, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 23 validation errors for A2ARequest
+SendMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'missing', 'loc': ['SendMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     166.1.190.229:29243 - "POST / HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obj, strict=strict, from_attributes=from_attributes, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 23 validation errors for A2ARequest
+SendMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'missing', 'loc': ['SendMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     166.1.190.229:21749 - "POST / HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obj, strict=strict, from_attributes=from_attributes, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 23 validation errors for A2ARequest
+SendMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'missing', 'loc': ['SendMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     166.1.190.229:22383 - "POST / HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obj, strict=strict, from_attributes=from_attributes, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 23 validation errors for A2ARequest
+SendMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'your-sessd...要买200个电池'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...000, 'success': True}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'contextId':...0000, 'success': True}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'missing', 'loc': ['SendMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'your-sessd1121aassssdas12321on-id', 'parts': [{'text': '我要买200个电池'}]}, 'senderName': '信通院', 'transactionResult': {'code': 0, 'message': '操作成功', 'data': {'txHash': '0x...', 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'destAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUas', 'amount': 50000, 'success': True}}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     166.1.190.229:10893 - "POST / HTTP/1.1" 200 OK
+/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [3943900]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8027 (Press CTRL+C to quit)
+/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [79587]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8027 (Press CTRL+C to quit)
+INFO:     121.228.147.36:29892 - "POST /AgentApi/getmessages HTTP/1.1" 404 Not Found
+INFO:     121.228.147.36:29892 - "POST /AgentApi/getmessages HTTP/1.1" 404 Not Found
+INFO:     121.228.147.36:29892 - "POST /AgentApi/getmessages HTTP/1.1" 404 Not Found
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+  File "/home/ubuntu/a2a/lg_battery_supply_agent/.venv/lib/python3.13/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obj, strict=strict, from_attributes=from_attributes, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 23 validation errors for A2ARequest
+SendMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...y': 'user_private_key'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'session_12...采购1000个轮胎'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'session_12...采购1000个轮胎'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...y': 'user_private_key'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.messageId
+  Field required [type=missing, input_value={'contextId': 'session_12...采购1000个轮胎'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SendStreamingMessageRequest.params.message.role
+  Field required [type=missing, input_value={'contextId': 'session_12...采购1000个轮胎'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...y': 'user_private_key'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...y': 'user_private_key'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...y': 'user_private_key'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...y': 'user_private_key'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...y': 'user_private_key'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...y': 'user_private_key'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.id
+  Field required [type=missing, input_value={'params': {'message': {'...y': 'user_private_key'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'contextId':...ey': 'user_private_key'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'missing', 'loc': ['SendMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'messageId'], 'msg': 'Field required', 'input': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SendStreamingMessageRequest', 'params', 'message', 'role'], 'msg': 'Field required', 'input': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'id'], 'msg': 'Field required', 'input': {'params': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'contextId': 'session_12345', 'parts': [{'text': '我需要采购1000个轮胎'}]}, 'senderAddress': 'did:bid:efUGVkkJ746m4iCKgSpECXcni4v1cUaQ', 'privateKey': 'user_private_key'}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     121.228.147.36:31007 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     121.228.147.36:31386 - "POST / HTTP/1.1" 200 OK
+INFO:     121.237.36.31:26727 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     121.237.36.30:58040 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     121.237.36.27:23882 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     121.237.36.31:42164 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     121.237.36.28:40916 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     121.237.36.27:8588 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     183.134.59.133:24333 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     183.134.59.133:24334 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     183.134.59.133:24335 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     183.134.59.133:24336 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     87.236.176.20:46747 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     123.160.223.73:42670 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.160.223.73:42683 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:45106 - "POST / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     118.193.59.41:41050 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     118.193.59.41:55266 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     118.193.59.41:55278 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     118.193.59.41:55294 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     118.193.59.41:55310 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     118.193.59.41:55322 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     118.193.59.41:55332 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     185.247.137.63:57447 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:46966 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:41346 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:52336 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:59372 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:56772 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     166.1.190.229:28045 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     166.1.190.229:8905 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:48934 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:53514 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:46456 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:59470 - "POST / HTTP/1.1" 200 OK
+INFO:     45.79.181.223:39428 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.76:43495 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.115.134:41121 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     192.155.90.220:63922 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     111.7.96.176:49956 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:55976 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:36998 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:51228 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:54396 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:48942 - "POST / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:35304 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:52444 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:51298 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:50878 - "POST / HTTP/1.1" 200 OK
+INFO:     185.247.137.84:56367 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     111.7.96.157:41974 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.105.128.11:56702 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.221:33597 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     123.160.223.72:24676 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.104.210.105:43075 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.208:26616 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.79.181.223:58962 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     87.236.176.56:58029 - "GET / HTTP/1.1" 405 Method Not Allowed

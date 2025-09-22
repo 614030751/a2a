@@ -1,0 +1,1208 @@
+INFO:     Started server process [3306816]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10801 (Press CTRL+C to quit)
+INFO:     192.168.2.26:25324 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:27496 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:27506 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:27964 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:28650 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:28928 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:29074 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:29086 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:29110 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:4182 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     Started server process [3416932]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10802 (Press CTRL+C to quit)
+INFO:     Started server process [3421159]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10802 (Press CTRL+C to quit)
+INFO:     192.168.2.122:63208 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     192.168.2.248:57956 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     192.168.2.248:60098 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     192.168.2.122:63603 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:64012 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:64964 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     192.168.2.26:65104 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+/home/ubuntu/a2a/plan_agent/.venv/lib/python3.12/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [50258]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8020 (Press CTRL+C to quit)
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:46350 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:55284 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:55474 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:55484 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.215.38:54068 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.215.38:49720 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     47.104.192.131:50084 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     47.104.192.131:37134 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:37142 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:37144 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:37154 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:37162 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     47.104.192.131:37178 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.60:37708 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.60:47420 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.60:47424 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.60:47512 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.146.60:47572 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.60:36962 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:39484 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:33700 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     216.218.206.67:42754 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     216.218.206.67:63492 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     195.184.76.23:53639 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     195.184.76.213:44201 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     205.210.31.98:58818 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     114.26.133.251:14237 - "POST /AgentApi/getmessages HTTP/1.1" 404 Not Found
+INFO:     114.26.133.251:17131 - "POST /AgentApi/getmessages HTTP/1.1" 404 Not Found
+/home/ubuntu/a2a/plan_agent/.venv/lib/python3.12/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [323957]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8020 (Press CTRL+C to quit)
+INFO:     124.156.181.138:37461 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '我要计划生产200辆汽车' for session: 064cfb27-df75-4422-afbf-4bd19b5645d5
+INFO:     124.156.181.138:40861 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+WARNING:  Unsupported upgrade request.
+INFO:     127.0.0.1:44354 - "POST / HTTP/1.1" 404 Not Found
+WARNING:  Unsupported upgrade request.
+INFO:     127.0.0.1:49492 - "POST / HTTP/1.1" 404 Not Found
+INFO:     124.156.181.138:44563 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '帮我生产100辆汽车' for session: 064cfb27-df75-4422-afbf-4bd19b5645d5
+INFO:     124.156.181.138:39663 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+/home/ubuntu/a2a/plan_agent/.venv/lib/python3.12/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [465186]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8020 (Press CTRL+C to quit)
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     212.107.29.198:52662 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     212.107.29.198:39260 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     212.107.29.198:12890 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     212.107.29.198:15346 - "POST / HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/plan_agent/.venv/lib/python3.12/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/plan_agent/.venv/lib/python3.12/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 19 validation errors for A2ARequest
+SendMessageRequest.method
+  Input should be 'message/send' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SendStreamingMessageRequest.method
+  Input should be 'message/stream' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetTaskRequest.method
+  Input should be 'tasks/get' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.method
+  Input should be 'tasks/cancel' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.method
+  Input should be 'tasks/pushNotificationConfig/set' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.method
+  Input should be 'tasks/pushNotificationConfig/get' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.method
+  Input should be 'tasks/resubscribe' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.method
+  Input should be 'tasks/pushNotificationConfig/list' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.method
+  Input should be 'tasks/pushNotificationConfig/delete' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'literal_error', 'loc': ['SendMessageRequest', 'method'], 'msg': "Input should be 'message/send'", 'input': 'agent.message.send', 'ctx': {'expected': "'message/send'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'literal_error', 'loc': ['SendStreamingMessageRequest', 'method'], 'msg': "Input should be 'message/stream'", 'input': 'agent.message.send', 'ctx': {'expected': "'message/stream'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'literal_error', 'loc': ['GetTaskRequest', 'method'], 'msg': "Input should be 'tasks/get'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/get'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['CancelTaskRequest', 'method'], 'msg': "Input should be 'tasks/cancel'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/cancel'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['SetTaskPushNotificationConfigRequest', 'method'], 'msg': "Input should be 'tasks/pushNotificationConfig/set'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/pushNotificationConfig/set'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['GetTaskPushNotificationConfigRequest', 'method'], 'msg': "Input should be 'tasks/pushNotificationConfig/get'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/pushNotificationConfig/get'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['TaskResubscriptionRequest', 'method'], 'msg': "Input should be 'tasks/resubscribe'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/resubscribe'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['ListTaskPushNotificationConfigRequest', 'method'], 'msg': "Input should be 'tasks/pushNotificationConfig/list'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/pushNotificationConfig/list'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'method'], 'msg': "Input should be 'tasks/pushNotificationConfig/delete'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/pushNotificationConfig/delete'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '9dcdca95-e381-4fe4-b519-d9c1997dd4ea', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     212.107.29.198:56992 - "POST / HTTP/1.1" 200 OK
+Traceback (most recent call last):
+  File "/home/ubuntu/a2a/plan_agent/.venv/lib/python3.12/site-packages/a2a/server/apps/jsonrpc/jsonrpc_app.py", line 205, in _handle_requests
+    a2a_request = A2ARequest.model_validate(body)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/a2a/plan_agent/.venv/lib/python3.12/site-packages/pydantic/main.py", line 705, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 19 validation errors for A2ARequest
+SendMessageRequest.method
+  Input should be 'message/send' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SendStreamingMessageRequest.method
+  Input should be 'message/stream' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetTaskRequest.method
+  Input should be 'tasks/get' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CancelTaskRequest.method
+  Input should be 'tasks/cancel' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CancelTaskRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.method
+  Input should be 'tasks/pushNotificationConfig/set' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetTaskPushNotificationConfigRequest.params.pushNotificationConfig
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetTaskPushNotificationConfigRequest.params.taskId
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.method
+  Input should be 'tasks/pushNotificationConfig/get' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetTaskPushNotificationConfigRequest.params.TaskIdParams.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetTaskPushNotificationConfigRequest.params.GetTaskPushNotificationConfigParams.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+TaskResubscriptionRequest.method
+  Input should be 'tasks/resubscribe' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+TaskResubscriptionRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListTaskPushNotificationConfigRequest.method
+  Input should be 'tasks/pushNotificationConfig/list' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.method
+  Input should be 'tasks/pushNotificationConfig/delete' [type=literal_error, input_value='agent.message.send', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+DeleteTaskPushNotificationConfigRequest.params.id
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+DeleteTaskPushNotificationConfigRequest.params.pushNotificationConfigId
+  Field required [type=missing, input_value={'message': {'kind': 'mes...200个轮胎给我'}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+WARNING:a2a.server.apps.jsonrpc.jsonrpc_app:Request Error (ID: None): Code=-32600, Message='Request payload validation error', Data=[{'type': 'literal_error', 'loc': ['SendMessageRequest', 'method'], 'msg': "Input should be 'message/send'", 'input': 'agent.message.send', 'ctx': {'expected': "'message/send'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'literal_error', 'loc': ['SendStreamingMessageRequest', 'method'], 'msg': "Input should be 'message/stream'", 'input': 'agent.message.send', 'ctx': {'expected': "'message/stream'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'literal_error', 'loc': ['GetTaskRequest', 'method'], 'msg': "Input should be 'tasks/get'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/get'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['GetTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['CancelTaskRequest', 'method'], 'msg': "Input should be 'tasks/cancel'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/cancel'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['CancelTaskRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['SetTaskPushNotificationConfigRequest', 'method'], 'msg': "Input should be 'tasks/pushNotificationConfig/set'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/pushNotificationConfig/set'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfig'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['SetTaskPushNotificationConfigRequest', 'params', 'taskId'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['GetTaskPushNotificationConfigRequest', 'method'], 'msg': "Input should be 'tasks/pushNotificationConfig/get'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/pushNotificationConfig/get'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'TaskIdParams', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['GetTaskPushNotificationConfigRequest', 'params', 'GetTaskPushNotificationConfigParams', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['TaskResubscriptionRequest', 'method'], 'msg': "Input should be 'tasks/resubscribe'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/resubscribe'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['TaskResubscriptionRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['ListTaskPushNotificationConfigRequest', 'method'], 'msg': "Input should be 'tasks/pushNotificationConfig/list'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/pushNotificationConfig/list'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['ListTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'literal_error', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'method'], 'msg': "Input should be 'tasks/pushNotificationConfig/delete'", 'input': 'agent.message.send', 'ctx': {'expected': "'tasks/pushNotificationConfig/delete'"}, 'url': 'https://errors.pydantic.dev/2.11/v/literal_error'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'id'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}, {'type': 'missing', 'loc': ['DeleteTaskPushNotificationConfigRequest', 'params', 'pushNotificationConfigId'], 'msg': 'Field required', 'input': {'message': {'kind': 'message', 'role': 'user', 'messageId': '06188bb8-fba6-492f-aafa-7cf0b89cecc6', 'parts': [{'kind': 'text', 'text': '生产200个轮胎给我'}]}}, 'url': 'https://errors.pydantic.dev/2.11/v/missing'}]
+INFO:     212.107.29.198:22368 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     212.107.29.198:4712 - "POST / HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     212.107.29.198:65070 - "POST / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     91.231.89.6:53953 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     91.231.89.85:37393 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     184.105.247.252:64108 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.252:16104 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.134.148.59:57204 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.134.148.59:57208 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.112:39322 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.112:39324 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.112:51870 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.138.112:51880 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.112:35946 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     205.210.31.47:59678 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.195:60290 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.195:27986 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.137.73.221:51920 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.137.73.221:59914 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.44:44150 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.44:48390 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.44:48394 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.44:48406 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.44:48408 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.44:51048 - "GET /security.txt HTTP/1.1" 404 Not Found
+INFO:     147.185.132.67:65506 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.32:20156 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.36:7473 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.105:47608 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.105:46272 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.105:46274 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.105:34264 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.145.105:34268 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.105:34302 - "GET /wiki HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:45216 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:48436 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.132.64:63784 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.101:38624 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.101:40640 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.101:40672 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.101:43280 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.145.101:43288 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.101:43362 - "GET /login HTTP/1.1" 404 Not Found
+INFO:     65.49.1.202:47650 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.209:52617 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     3.132.23.201:49762 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.23.201:49798 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.142.154.101:47372 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.58.220.215:55514 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.58.220.215:55572 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.82.78.106:38976 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     147.185.132.100:58836 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     1.24.16.18:41109 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     116.168.74.92:51713 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.53:35938 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.53:37020 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.53:39470 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.53:50170 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.53:50184 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.53:52846 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     206.168.34.203:45654 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.203:34864 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.203:52766 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.203:57508 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.203:45544 - "GET /security.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:60436 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     74.82.47.4:54830 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     74.82.47.4:13168 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.146:38734 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.154.146:37026 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.154.146:37028 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.146:43544 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     199.45.154.146:43556 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.146:43578 - "GET /security.txt HTTP/1.1" 404 Not Found
+INFO:     3.137.73.221:39088 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.137.73.221:60146 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.94:30750 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.105:53647 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.132.186:62230 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.54:43272 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.54:43298 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.54:36490 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.54:50290 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.54:45688 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     3.130.96.91:35898 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:34386 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.215.38:34760 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.215.38:40552 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     173.255.221.189:55918 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     198.235.24.199:62380 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.115:6092 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.17:39268 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.29:27723 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     207.90.244.6:52030 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.90.244.6:45154 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     162.142.125.112:50136 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.142.125.112:50152 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.112:36376 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     162.142.125.112:36410 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.112:36442 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     3.137.73.221:60100 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.137.73.221:59104 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.100:58064 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     91.230.168.104:34655 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.68:53621 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     91.196.152.87:51361 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     45.156.128.107:54247 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.156.128.106:36667 - "GET /showLogin.cc HTTP/1.1" 404 Not Found
+INFO:     65.49.1.182:16404 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.191:61551 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     195.184.76.124:32985 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     91.230.168.29:40723 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.230.168.204:43345 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     34.76.248.112:60472 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.214:48973 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     91.196.152.120:58639 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.83:33266 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.83:33304 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.83:60656 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.83:57206 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.83:57256 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:41026 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.130.96.91:54016 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.143.33.63:38438 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.143.33.63:57944 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:44834 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.130.96.91:43412 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.149.59.26:49930 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.149.59.26:45576 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.55:55410 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.55:51652 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.55:51682 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.55:51766 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.146.55:51770 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.55:35632 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     205.210.31.229:58488 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     74.82.47.4:63180 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     74.82.47.4:57084 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     3.130.96.91:45968 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:57738 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     205.210.31.175:63910 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.162:52230 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.162:52244 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.162:37938 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.138.162:42990 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.162:42218 - "GET /wiki HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.152:58954 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.154:59201 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.200:38408 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.200:43192 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.200:43276 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.138.200:41176 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.200:41236 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     3.134.148.59:54898 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.134.148.59:32900 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.59:36554 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.59:43610 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.59:58292 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.59:52330 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.59:52362 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.59:56030 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     198.235.24.233:60654 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.192:10574 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.193:22237 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.110:48612 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.110:58312 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.110:58320 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.110:50426 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.145.110:50450 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.110:50528 - "GET /login HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.105.128.13:17534 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.130.96.91:44488 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.130.96.91:44496 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.132.99:61454 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.150:49652 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.154.150:59604 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.154.150:59616 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.150:42586 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     199.45.154.150:42588 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.150:44718 - "GET /wiki HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     184.105.139.68:22364 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.139.68:39390 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.49:44416 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.49:43886 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.49:43888 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.49:48466 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.146.49:48468 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.49:55550 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     87.236.176.78:35417 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.118:42118 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.118:47486 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.118:33520 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.118:45256 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.118:55340 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.118:51380 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     3.149.59.26:42330 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.149.59.26:38082 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.231:64136 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.196:12578 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.196:12116 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     45.33.109.18:54815 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.104.11.46:28874 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.62:36342 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.62:50086 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.62:55014 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.62:42806 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.146.62:42818 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.62:44236 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     3.143.33.63:56838 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.143.33.63:38306 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.86:65056 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     123.160.223.75:54126 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.160.223.72:60894 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.160.223.74:58769 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.182:9612 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.183:30325 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.72:53836 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.72:53868 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.72:58892 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.72:58932 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.72:44960 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     165.154.152.66:51360 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.131.215.38:43674 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.131.215.38:43698 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.23.201:50508 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.23.201:41500 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     195.184.76.0:37861 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     195.184.76.210:57963 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     147.185.132.25:64572 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     91.231.89.116:57169 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.20.68:34222 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.20.68:57934 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     91.196.152.16:43585 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.244:37357 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     87.236.176.76:37493 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.186:36372 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.186:54838 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.215.38:38424 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.186:45720 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.138.186:45762 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.186:45864 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     3.131.215.38:46848 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.176:48660 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.176:53566 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.176:53580 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.176:51936 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.138.176:51944 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.176:52126 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     185.247.137.10:35553 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.172:47902 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.172:11239 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     205.210.31.109:64938 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     45.82.78.114:34734 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.91.127.22:33096 - "CONNECT ipv4.jsonip.com%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.149.59.26:44764 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.149.59.26:51944 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.143.33.63:41160 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.143.33.63:45390 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.55:60328 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.55:52662 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.55:40386 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.138.55:42954 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.55:41212 - "GET /login HTTP/1.1" 404 Not Found
+INFO:     198.235.24.223:61856 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.80:53946 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.81:56635 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.51:50668 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.51:54082 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.51:54090 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.51:58152 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.146.51:58168 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.51:50854 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     115.231.78.14:52702 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     115.231.78.14:31951 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     115.231.78.14:26964 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     115.231.78.14:4271 - "GET /robots.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.115:16016 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:48242 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.130.96.91:37048 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.249:62232 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.182:48390 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.182:48410 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.182:47870 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.138.182:47878 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.182:47260 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     184.105.247.195:23102 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.195:38210 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.134.148.59:43214 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.134.148.59:60064 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     87.236.176.174:45745 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.52:43942 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.52:51854 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.52:51872 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.52:58946 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.146.52:58954 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.52:59012 - "GET /login HTTP/1.1" 404 Not Found
+INFO:     205.210.31.175:60528 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.128:41768 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.154.128:56642 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.154.128:56654 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.128:56706 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     199.45.154.128:56710 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.128:50790 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     184.105.247.196:12740 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.196:8670 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.207.110:57779 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.208:25940 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.131.215.38:35214 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.215.38:50316 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.215.38:46872 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.132.37:59022 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.38:43034 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.38:43050 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.38:41832 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.38:36818 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.38:36836 - "GET /security.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.223:37556 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.142.125.223:57270 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.142.125.223:57280 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.223:45930 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     162.142.125.223:43540 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.223:43602 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     65.49.1.38:33750 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.42:5475 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.23.201:35454 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.132.23.201:52104 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     205.210.31.78:60294 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.152:36870 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.166:32459 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.212:43560 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.212:43564 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.212:38058 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.212:38070 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.212:34708 - "GET /robots.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.244:61252 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.130.96.91:58036 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:40198 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.208:45933 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     195.184.76.135:48003 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     195.184.76.228:41573 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     115.231.78.14:45293 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     115.231.78.14:45204 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     115.231.78.14:23885 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     115.231.78.14:19912 - "GET /robots.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.221:48259 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     91.196.152.112:43717 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     180.163.220.112:20758 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     180.163.220.41:9143 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     180.163.220.95:54437 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     180.163.220.41:41290 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     180.163.220.96:11849 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     180.163.220.46:7142 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     180.163.220.112:13365 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     162.142.125.124:48992 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.37:55238 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.37:55266 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.37:53914 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.138.37:33548 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.37:39306 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     3.132.23.201:52494 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.23.201:56076 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.52:49704 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.59:20341 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     205.210.31.173:60352 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.44:53674 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.44:53058 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.44:53068 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.44:37120 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.44:37124 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.44:35012 - "GET /security.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.109:35278 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.109:54402 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.109:54414 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.109:54512 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.145.109:40566 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.109:40574 - "GET /robots.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.106:34160 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.106:42454 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.106:42484 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.106:42578 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.145.106:42580 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.106:35150 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.93:38656 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.155.93:52958 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.155.93:52964 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.93:52970 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     199.45.155.93:52988 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.93:36082 - "GET /login HTTP/1.1" 404 Not Found
+INFO:     3.130.96.91:32850 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:38678 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.228.53.78:33090 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     184.105.139.69:31708 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.139.69:38006 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     147.185.132.60:62318 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     156.232.94.17:10420 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.102:43283 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.67:59350 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.67:59352 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.67:54972 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.67:54982 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.67:55060 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     198.235.24.97:64794 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.132.23.201:44996 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.23.201:48686 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     65.49.1.232:29892 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.238:47279 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.55:39490 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.55:39498 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.55:55892 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.55:55914 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.55:37948 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     3.131.215.38:56206 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.131.215.38:56212 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     184.105.247.195:60950 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.195:35872 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.196:38390 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.142.125.196:44680 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.142.125.196:44684 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.196:44694 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     162.142.125.196:44698 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.196:48652 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     205.210.31.75:59156 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     123.160.223.72:58889 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     123.160.223.73:47884 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     185.226.197.67:33075 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.226.197.70:46391 - "GET /showLogin.cc HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.143.33.63:47900 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.143.33.63:47904 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.132.23.201:59266 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.23.201:38804 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.111:27292 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.108:2366 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.118:35235 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.83:52768 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.83:52784 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.83:54572 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     206.168.34.83:54596 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.83:54648 - "GET /robots.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     87.236.176.107:58161 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     205.210.31.97:61604 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.194:35130 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.194:45048 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.194:45058 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.194:54408 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.138.194:54414 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.194:55896 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     112.4.101.71:47352 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     106.75.101.70:48526 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     106.75.101.70:48628 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     106.75.101.70:48728 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     106.75.101.70:48726 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     3.130.96.91:41896 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:38590 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:57510 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:52176 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.134.148.59:55966 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.149.59.26:39602 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.149.59.26:56528 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.215.38:48784 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.131.215.38:44180 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.82.78.102:43706 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.82.78.113:54956 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     147.185.132.231:59406 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.142.125.120:40574 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.142.125.120:40576 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.120:41210 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     162.142.125.120:41224 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.120:41320 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     184.105.247.196:13420 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.196:57908 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.52:57882 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.52:33620 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.146.52:54274 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.52:46916 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     167.94.146.52:46932 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.52:60460 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     198.235.24.115:64550 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.23.201:44600 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.132.23.201:33934 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.106:44296 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.106:49590 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.106:49600 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.106:49678 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.106:59434 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.96:50776 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.155.96:59288 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.155.96:59308 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.96:48942 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.96:48958 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     195.184.76.168:49269 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     195.184.76.3:40209 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.93:35179 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.137:26904 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.140:64779 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.149.59.26:42694 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.134.148.59:56494 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.134.148.59:52124 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.186:42576 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.223:55170 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.66:52402 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     205.210.31.243:65106 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.178:45614 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.72:59752 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.41:39118 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.50:52326 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.212:27074 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.218:47489 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.118:34029 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.109:41732 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.109:47682 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.145.109:47732 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.109:47850 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.145.109:47852 - "GET /wiki HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.143.33.63:38996 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.228.53.174:47452 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.88:42892 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.88:58226 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     206.168.34.88:58232 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.88:52380 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     206.168.34.88:52394 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     165.154.125.139:6690 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     205.210.31.67:59468 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.182:56580 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.191:63205 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     139.144.52.241:50440 - "GET / HTTP/1.0" 405 Method Not Allowed
+INFO:     139.144.52.241:50454 - "OPTIONS / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.228.62.150:49392 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.143.33.63:44366 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.80:63980 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.105.128.13:14092 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     162.142.125.216:33276 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.197.122:49788 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.136:28145 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.121:48860 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.121:49348 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.94.138.121:49360 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.121:59430 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.138.121:59446 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     147.185.132.15:58204 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     3.134.148.59:60628 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     3.134.148.59:60354 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     101.70.104.188:60979 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     125.38.12.157:54341 - "GET / HTTP/1.1" 405 Method Not Allowed

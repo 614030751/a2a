@@ -1,0 +1,487 @@
+INFO:     Started server process [182060]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8033 (Press CTRL+C to quit)
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:41168 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:41182 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:41192 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     45.149.186.20:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:53984 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:53994 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 6f3667d8-e371-42cd-8c4a-26ea91ad5349
+INFO:     45.149.186.20:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+为 tire_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7ca2f9a92510>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+INFO:     114.26.133.251:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55622 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:     45.149.186.20:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:     45.149.186.20:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 6854cf4d-c5af-4110-8165-cdee5465e0c6
+INFO:     114.26.133.251:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 11cd5a05-c7e2-4687-b184-c1fc95c543a2
+INFO:     45.149.186.20:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:     45.149.186.20:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 992871e4-a7cb-40ee-bb97-3346fb9b8e72
+INFO:     45.149.186.20:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/a2a/factoryAgent/__main__.py", line 10, in <module>
+    from agent import FactoryAgent
+  File "/home/ubuntu/a2a/factoryAgent/agent.py", line 1, in <module>
+    from google.adk.agents import LlmAgent,BaseAgent,SequentialAgent,ParallelAgent
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/__init__.py", line 16, in <module>
+    from .agents.llm_agent import Agent
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/agents/__init__.py", line 15, in <module>
+    from .base_agent import BaseAgent
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/agents/base_agent.py", line 44, in <module>
+    from ..events.event import Event
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/events/__init__.py", line 15, in <module>
+    from .event import Event
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/events/event.py", line 25, in <module>
+    from ..models.llm_response import LlmResponse
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/models/__init__.py", line 19, in <module>
+    from .llm_request import LlmRequest
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/models/llm_request.py", line 24, in <module>
+    from ..tools.base_tool import BaseTool
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/tools/__init__.py", line 17, in <module>
+    from .agent_tool import AgentTool
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/tools/agent_tool.py", line 25, in <module>
+    from ..memory.in_memory_memory_service import InMemoryMemoryService
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/memory/__init__.py", line 29, in <module>
+    from .vertex_ai_rag_memory_service import VertexAiRagMemoryService
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/adk/memory/vertex_ai_rag_memory_service.py", line 27, in <module>
+    from vertexai.preview import rag
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/vertexai/__init__.py", line 20, in <module>
+    from google.cloud.aiplatform import version as aiplatform_version
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform/__init__.py", line 24, in <module>
+    from google.cloud.aiplatform import initializer
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform/initializer.py", line 35, in <module>
+    from google.cloud.aiplatform import compat
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform/compat/__init__.py", line 18, in <module>
+    from google.cloud.aiplatform.compat import services
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform/compat/services/__init__.py", line 18, in <module>
+    from google.cloud.aiplatform_v1beta1.services.dataset_service import (
+        client as dataset_service_client_v1beta1,
+    )
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform_v1beta1/__init__.py", line 73, in <module>
+    from .services.metadata_service import MetadataServiceClient
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform_v1beta1/services/metadata_service/__init__.py", line 16, in <module>
+    from .client import MetadataServiceClient
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform_v1beta1/services/metadata_service/client.py", line 90, in <module>
+    from .transports.base import MetadataServiceTransport, DEFAULT_CLIENT_INFO
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform_v1beta1/services/metadata_service/transports/__init__.py", line 19, in <module>
+    from .base import MetadataServiceTransport
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform_v1beta1/services/metadata_service/transports/base.py", line 55, in <module>
+    class MetadataServiceTransport(abc.ABC):
+    ...<745 lines>...
+            raise NotImplementedError()
+  File "/home/ubuntu/a2a/factoryAgent/.venv/lib/python3.13/site-packages/google/cloud/aiplatform_v1beta1/services/metadata_service/transports/base.py", line 412, in MetadataServiceTransport
+    Union[operations_pb2.Operation, Awaitable[operations_pb2.Operation]],
+                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.local/share/uv/python/cpython-3.13.5-linux-x86_64-gnu/lib/python3.13/typing.py", line 429, in inner
+    return _caches[func](*args, **kwds)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyboardInterrupt
+INFO:     Started server process [186563]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8033 (Press CTRL+C to quit)
+INFO:     114.26.133.251:16959 - "POST /AgentApi/getmessages HTTP/1.1" 307 Temporary Redirect
+INFO:__main__:Received query: '帮我生产200辆汽车' for session: 064cfb27-df75-4422-afbf-4bd19b5645d5
+INFO:     114.26.133.251:21161 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+为 tire_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306dae7b0>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+为 battery_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306ca2850>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 87fcbd85-0a78-4f59-93c0-1340ac546cf0
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: d11d10d1-fc4d-4536-991b-7ce7e52d6228
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+为 frame_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306ca1590>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+为 tire_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306cb0b00>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+为 tire_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306dab950>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+INFO:     45.149.186.20:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 0441f6b7-493f-42e2-8f41-5e71442baf56
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 3b882d9b-9a3c-459b-aa12-c44bd8108bda
+INFO:     45.149.186.20:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 3ada51b1-62bd-45c9-90de-aa2c685e0b93
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 74f91a66-6f48-4cec-af79-575583c30d2a
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+为 battery_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306ceec30>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+为 tire_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306cf1480>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+为 tire_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306cf3ce0>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+为 tire_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306cf1d00>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 2d558aa8-ba85-44b5-ac11-f6568c8ef34a
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:     111.204.176.233:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: e4063dd8-7459-4845-a6ff-ecd0f2f9481b
+INFO:     111.204.176.233:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 39e8ecde-ba7b-49ef-9966-21ce272dca77
+INFO:     111.204.176.233:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+为 battery_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306cf05a0>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+为 tire_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306cf0160>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+为 tire_trade 执行的交易。收据: 
+--- 交易API调用失败 ---
+错误: HTTPConnectionPool(host='192.168.2.19', port=9090): Max retries exceeded with url: /agent-chain/chain/transfer (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77c306cf3df0>, 'Connection to 192.168.2.19 timed out. (connect timeout=None)'))
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 0d6c5900-9410-4907-8a10-1aedbb9a5352
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 36bdf908-9037-4eb6-9f9f-e0cc3ba85b4b
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 448b2607-1d5b-4f63-a65e-5d3c84b63ab6
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:     121.228.147.3:0 - "GET /AgentApi/agents HTTP/1.1" 404 Not Found
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 37f08d34-59cc-41f7-904f-fb0141337764
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:__main__:Received query: '我们准备启动新车型"Cyber-X"的试生产，请立即为我向供应商'宁德时代'(CATL)下达一张采购订单，采购100辆"Cyber-X"汽车的动力电池；同时向供应商米其林下达订单，采购100辆汽车所需的轮胎；向供应商高田工业下达订单，采购100辆汽车所需的车架。这些物料至关重要，必须在2025年9月30日之前送达我们的上海超级工厂。' for session: 5df04036-14f8-4ae6-9c14-02f406d9f9c3
+INFO:     121.228.147.3:0 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.

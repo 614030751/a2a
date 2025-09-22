@@ -1,0 +1,190 @@
+INFO:     Started server process [3499863]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10812 (Press CTRL+C to quit)
+INFO:     Started server process [65588]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8030 (Press CTRL+C to quit)
+WARNING:  Invalid HTTP request received.
+INFO:     47.253.47.101:35216 - "GET / HTTP/1.1" 404 Not Found
+INFO:     47.253.47.101:47046 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     47.253.47.101:47052 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     47.253.47.101:47062 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     47.253.47.101:47072 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     47.253.47.101:47086 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     47.253.47.101:47088 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:42398 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:42410 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     111.7.106.105:5343 - "GET / HTTP/1.1" 404 Not Found
+INFO:     111.7.96.178:53452 - "GET / HTTP/1.1" 404 Not Found
+INFO:     Started server process [420027]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8030 (Press CTRL+C to quit)
+WARNING:  Unsupported upgrade request.
+INFO:__main__:Received query: '你好' for session: 1452c31e-a42f-4ea3-aa43-df795b3bae49
+INFO:     43.162.109.76:47216 - "POST /AgentApi/getmessages/ HTTP/1.1" 200 OK
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+/home/ubuntu/a2a/battery_transport_agent/.venv/lib/python3.12/site-packages/google/protobuf/runtime_version.py:98: UserWarning: Protobuf gencode version 5.29.3 is exactly one major version older than the runtime version 6.31.1 at a2a.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+INFO:     Started server process [531822]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8030 (Press CTRL+C to quit)
+WARNING:  Invalid HTTP request received.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     124.156.181.138:39501 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:40220 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:49246 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:33768 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:57568 - "POST / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+INFO:google_adk.google.adk.models.google_llm:Sending out request, model: gemini-1.5-pro, backend: GoogleLLMVariant.GEMINI_API, stream: False
+INFO:google_genai.models:AFC is enabled with max remote calls: 10.
+INFO:httpx:HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent "HTTP/1.1 200 OK"
+INFO:google_adk.google.adk.models.google_llm:Response received from the model.
+INFO:     43.162.109.76:59774 - "POST / HTTP/1.1" 200 OK
+INFO:     185.247.137.111:55045 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.33.12.214:44516 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.208:59438 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.236.228.229:18976 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.196:50000 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     184.105.247.196:16212 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.82.78.108:45722 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     180.149.125.169:32979 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     65.49.1.38:28532 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.41:57929 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     65.49.1.52:19008 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.52:55733 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.219:45185 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.122:59406 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.125:28989 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.163:55763 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     172.104.11.34:46592 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     211.139.7.5:41859 - "GET /rs-status HTTP/1.1" 404 Not Found
+INFO:     36.106.166.163:24617 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     42.63.51.122:37668 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.222:30234 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.228:5583 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     87.236.176.195:38879 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.94:4466 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.102:26561 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.251:58495 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     106.75.37.247:34578 - "GET /rs-status HTTP/1.1" 404 Not Found
+INFO:     106.75.37.247:34794 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     106.75.129.36:38734 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     106.75.129.36:38962 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.52:15116 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.63:11051 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     216.218.206.69:23486 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     216.218.206.69:46722 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     185.247.137.202:45439 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.152:60790 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.158:37975 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     140.206.195.49:7440 - "GET /rs-status HTTP/1.1" 404 Not Found
+INFO:     113.200.72.204:52752 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     119.163.46.250:31205 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     65.49.1.192:54524 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.199:9567 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.193:10780 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.192:2964 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.192:62489 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.24:29404 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.36:46359 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     185.247.137.125:52245 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     223.167.169.77:4591 - "GET /rs-status HTTP/1.1" 404 Not Found
+INFO:     61.167.255.171:42318 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     120.192.27.53:59106 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.222:24948 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.224:57815 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     64.62.156.132:19706 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.135:49615 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.218:54694 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     185.247.137.13:56817 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.94:29056 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.105:37835 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     45.82.78.114:44092 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.108:53432 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.156.119:12973 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.8.221:54900 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.104.11.34:22304 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     60.13.138.100:58581 - "GET /rs-status HTTP/1.1" 404 Not Found
+INFO:     183.94.174.137:18818 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     171.36.7.236:6223 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.94:65316 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.94:41837 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     172.234.231.96:19142 - "GET / HTTP/1.0" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.197.167:51884 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.62.197.178:43265 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     87.236.176.127:60135 - "GET / HTTP/1.1" 405 Method Not Allowed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     65.49.1.108:46214 - "GET / HTTP/1.1" 405 Method Not Allowed
+INFO:     65.49.1.111:29699 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Unsupported upgrade request.
+INFO:     43.162.109.76:53032 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
